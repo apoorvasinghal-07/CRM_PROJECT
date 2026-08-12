@@ -1,4 +1,3 @@
-
 # CRM Project
 
 A web-based Customer Relationship Management (CRM) application developed using Python and Django. The project provides a dynamic platform for managing products, customer inquiries, applications, and website content through a user-friendly interface and Django Admin Panel.
