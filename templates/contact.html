@@ -1,0 +1,57 @@
+{% include 'cms/header.html' %}
+
+<!-- Title page -->
+<section class="bg-img1 txt-center p-lr-15 p-tb-92" style="background-image: url('/static/images/bg-01.jpg');">
+    <h2 class="ltext-105 cl0 txt-center">
+        Contact
+    </h2>
+</section>
+
+<!-- Content page -->
+<section class="bg0 p-t-104 p-b-116">
+    <div class="container">
+        <div class="flex-w flex-tr">
+
+            <!-- Contact Form -->
+            <div class="size-210 bor10 p-lr-70 p-t-55 p-b-70 w-full-md">
+                <form action="contactForm" method="POST">
+                     {% csrf_token %}
+                    <h4 class="mtext-105 cl2 txt-center p-b-30">
+                        Send Us A Message
+                    </h4>
+
+                    <input class="form-control mb-3" type="text" name="name"  placeholder="Your Name" required>
+                    <input class="form-control mb-3" type="email"name="email" placeholder="Your Email Address" required>
+                    <input class="form-control mb-3" type="text" name="phone"  placeholder="Phone no." required>
+                    <input class="form-control mb-3" type="text" name="subject"  placeholder="Subject" required>
+                    <textarea class="form-control mb-3" placeholder="How Can We Help?" name="message" required></textarea>
+
+                    <button class="btn btn-dark w-100" type="submit" name="submit">
+                        Submit
+                    </button>
+                </form>
+            </div>
+
+            <!-- Contact Info -->
+            <div class="size-210 bor10 flex-w flex-col-m p-lr-93 p-tb-30 w-full-md">
+
+                <p><b>Address:</b><br>
+                Coza Store Center, New York</p>
+
+                <br>
+
+                <p><b>Phone:</b><br>
+                +1 800 1236879</p>
+
+                <br>
+
+                <p><b>Email:</b><br>
+                contact@example.com</p>
+
+            </div>
+
+        </div>
+    </div>
+</section>
+
+{% include 'cms/footer.html' %}
